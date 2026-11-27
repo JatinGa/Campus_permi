@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Campus Permission Management System (CPMS)
 -- Sample Seed Data
--- Default test password for all sample accounts: Password@123
+-- Default test password: Password@123 (except jgarg1_be24@thapar.edu: 123456)
 -- (Hashed with BCrypt cost 10)
 -- ============================================================================
 
@@ -55,7 +55,7 @@ INSERT INTO Societies (society_name, description, faculty_advisor_id) VALUES
 -- 4. Club/Society Representatives
 -- ----------------------------------------------------------------------------
 INSERT INTO Users (name, email, password_hash, role, society_id) VALUES
-('Aarav Singh', 'aarav.ccs@thapar.edu', '$2a$10$N/vLwfPMYwpdn56OSbIRs.4d1ZBT.CInx46wprCHS7M7rK76pFlpm', 'CLUB_REP', 1),
+('Aarav Singh', 'jgarg1_be24@thapar.edu', '$2a$10$X/xisxoUnaFyKHbR6bQSveUHASq8rK5JlZtQTkJnGmLT4xvQX7QKC', 'CLUB_REP', 1),
 ('Priya Nair', 'priya.acm@thapar.edu', '$2a$10$N/vLwfPMYwpdn56OSbIRs.4d1ZBT.CInx46wprCHS7M7rK76pFlpm', 'CLUB_REP', 2),
 ('Kabir Mehta', 'kabir.lit@thapar.edu', '$2a$10$N/vLwfPMYwpdn56OSbIRs.4d1ZBT.CInx46wprCHS7M7rK76pFlpm', 'CLUB_REP', 3);
 

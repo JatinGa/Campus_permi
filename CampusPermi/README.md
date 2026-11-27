@@ -43,11 +43,11 @@ CPMS is a layered JavaFX desktop application that digitises club and society per
 
 ## Sample Test Accounts
 
-All seeded accounts in `database/sample_data.sql` use the test password **`Password@123`** (stored as BCrypt hashes):
+The CCS representative uses **`jgarg1_be24@thapar.edu`** with password **`123456`**. Other seeded accounts use **`Password@123`**. Passwords are stored as BCrypt hashes in both copies of `sample_data.sql`.
 
 | Role | Name | Email |
 |---|---|---|
-| Club/Society Representative (CCS) | Aarav Singh | `aarav.ccs@thapar.edu` |
+| Club/Society Representative (CCS) | Aarav Singh | `jgarg1_be24@thapar.edu` |
 | Club/Society Representative (ACM) | Priya Nair | `priya.acm@thapar.edu` |
 | Club/Society Representative (LitSoc) | Kabir Mehta | `kabir.lit@thapar.edu` |
 | Faculty Advisor (CCS & ACM) | Dr. Rajesh Sharma | `rajesh.sharma@thapar.edu` |
